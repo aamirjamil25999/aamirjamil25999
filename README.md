@@ -11,7 +11,7 @@ I build retail software for two sides of the same problem. At Growz, I work on h
 - **[GrowzAI at Growz](https://aamirjamil25999.github.io/Online-resume/#growzai)** — Built the React Native field app and worked on the admin console. The app supports photo-based SKU review, offline manual audits with SQLite and planogram checks. I’m developing backend services for shelf recognition and AI-assisted planogram generation.
 - **[SupermarketBrains at Yak Technologies](https://aamirjamil25999.github.io/Online-resume/#supermarketbrains)** — Built a drag-and-drop layout editor and linked racks to planograms. Product placement checks SKU dimensions, shelf load limits and available stock. The project uses React, TypeScript, NestJS and MongoDB.
 - **Payments at Yak Technologies** — Built payment APIs with idempotency, retries and webhook handling. Split a monolith into five services for users, products, carts, orders and payments.
-- **E-commerce at Synoviq** — Built React checkout flows, authenticated APIs and admin tools. Tuned MongoDB and SQL queries.
+- **[OptiKratos at Synoviq](https://aamirjamil25999.github.io/Online-resume/#optikratos)** — Developed backend services for CRM workflows and AI agents. Teams manage leads and track WhatsApp, email and SMS campaigns in one dashboard.
 - **Mentoring at AccioJob** — Conducted 1,000+ mock interviews and mentoring sessions combined. My early work in QA still shapes the edge cases I test for.
 
 ## Public projects
@@ -26,6 +26,7 @@ I build retail software for two sides of the same problem. At Growz, I work on h
 
 **Backend and AI** · TypeScript, Node.js, NestJS, Python, FastAPI, computer vision  
 **Web and mobile** · React, React Native, Expo, Next.js, Redux Toolkit  
-**Data and infrastructure** · MongoDB, PostgreSQL, MySQL, Redis, AWS, Docker, GitHub Actions
+**Data** · MongoDB, PostgreSQL, MySQL, Redis, SQLite  
+**Cloud and DevOps** · Amazon Web Services (AWS), Microsoft Azure, Docker, GitHub Actions, CI/CD
 
 I’m open to senior backend and full-stack AI roles in India, the US, Dubai and remote teams worldwide. [Send the role and location](mailto:aamirjamil25999@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/aamir-jamil-4266401b5/).
