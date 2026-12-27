@@ -8,7 +8,7 @@ I build retail software for two sides of the same problem. At Growz, I work on h
 
 ## Engineering work
 
-- **[GrowzAI at Growz](https://aamirjamil25999.github.io/Online-resume/#growzai)** — Built the React Native field app and worked on the admin console. The app supports photo-based SKU review, offline manual audits with SQLite and planogram checks. I’m developing backend services for shelf recognition and AI-assisted planogram generation.
+- **[GrowzAI at Growz](https://aamirjamil25999.github.io/Online-resume/#growzai)** — I worked on RF-DETR model training to detect products in shelf photos. I build backend services for SKU recognition and am developing AI-assisted planogram generation. I also built the React Native app for offline audits and worked on the admin console for reviewing matches.
 - **[SupermarketBrains at Yak Technologies](https://aamirjamil25999.github.io/Online-resume/#supermarketbrains)** — Built a drag-and-drop layout editor and linked racks to planograms. Product placement checks SKU dimensions, shelf load limits and available stock. The project uses React, TypeScript, NestJS and MongoDB.
 - **Payments at Yak Technologies** — Built payment APIs with idempotency, retries and webhook handling. Split a monolith into five services for users, products, carts, orders and payments.
 - **[OptiKratos at Synoviq](https://aamirjamil25999.github.io/Online-resume/#optikratos)** — Developed backend services for CRM workflows and AI agents. Teams manage leads and track WhatsApp, email and SMS campaigns in one dashboard.
@@ -24,7 +24,9 @@ I build retail software for two sides of the same problem. At Growz, I work on h
 
 ## Tools I use
 
-**Backend and AI** · TypeScript, Node.js, NestJS, Python, FastAPI, computer vision  
+**Computer vision** · RF-DETR model training, object detection, SKU recognition  
+**AI integration** · OpenAI API, Anthropic API, batch processing  
+**Backend** · TypeScript, Node.js, NestJS, Python, FastAPI  
 **Web and mobile** · React, React Native, Expo, Next.js, Redux Toolkit  
 **Data** · MongoDB, PostgreSQL, MySQL, Redis, SQLite  
 **Cloud and DevOps** · Amazon Web Services (AWS), Microsoft Azure, Docker, GitHub Actions, CI/CD
